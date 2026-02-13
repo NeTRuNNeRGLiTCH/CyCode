@@ -1,0 +1,27 @@
+# Visual Studio Temporary Files
+.vs/
+Debug/
+Release/
+x64/
+x86/
+*.sdf
+*.opensdf
+*.suo
+*.user
+*.db
+*.opendb
+
+# Compilation Output
+*.exe
+*.pdb
+*.ilk
+*.obj
+*.log
+*.tlog
+*.lastbuildstate
+*.idb
+
+# Intermediate Directories
+test/Debug/
+test/x64/
+test/Release/
